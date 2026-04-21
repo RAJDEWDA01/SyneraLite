@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="synera_primary">#5A97F7</color>
+    <color name="synera_accent">#39D5B6</color>
+    <color name="screen_bg">#0F1724</color>
+    <color name="surface_card">#162234</color>
+    <color name="text_primary">#E7EEFA</color>
+    <color name="text_secondary">#9FB0CC</color>
+    <color name="text_hint">#7F91AE</color>
+    <color name="stroke_soft">#2A3852</color>
+    <color name="danger">#FF8B8B</color>
+    <color name="danger_bg">#3A2228</color>
+    <color name="message_received_bg">#1E2B41</color>
+    <color name="message_sent_bg">#5A97F7</color>
+    <color name="message_received_text">#DFE8F8</color>
+    <color name="message_sent_text">#0F1724</color>
+</resources>
